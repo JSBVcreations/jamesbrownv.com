@@ -1,4 +1,7 @@
 module.exports = function(eleventyConfig) {
+  // Copied to _site/.htaccess (security headers on DreamHost).
+  eleventyConfig.addPassthroughCopy({ "blog/.htaccess": ".htaccess" });
+
   return {
     dir: {
       input: "blog",
